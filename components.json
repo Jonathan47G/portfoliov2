@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "new-york",
+  "tsx": true,
+  "rsc": true,
+  "tailwind": {
+    "config": "",
+    "css": "apps/portfolio/src/app/global.css",
+    "baseColor": "zinc",
+    "cssVariables": true
+  },
+  "aliases": {
+    "ui": "@portfoliov2/shared-shadcn",
+    "components": "@portfoliov2/shared-shadcn",
+    "utils": "@portfoliov2/shared-shadcn/lib/utils"
+  }
+}

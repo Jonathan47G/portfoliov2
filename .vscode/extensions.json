@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss",
+    "eamodio.gitlens",
+    "formulahendry.auto-rename-tag",
+    "vscjava.vscode-java-pack",
+    "humao.rest-client",
+    "ms-playwright.playwright",
+    "firsttris.vscode-jest-runner"
+  ]
+}
