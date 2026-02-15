@@ -12,7 +12,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr" data-theme="default">
-      <body className="min-h-screen bg-background text-foreground antialiased">{children}</body>
+      <body className="min-h-dvh bg-background text-foreground antialiased">{children}</body>
     </html>
   );
 }

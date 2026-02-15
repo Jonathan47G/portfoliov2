@@ -1,5 +1,20 @@
-import { hero, navItems, PortfolioHomeTemplate, projects, skills } from '@portfoliov2/portfolio-feature';
+import {
+  dailyWorkItems,
+  hero,
+  navItems,
+  PortfolioHomeTemplate,
+  projects,
+  skills,
+} from '@portfoliov2/portfolio-feature';
 
 export default function HomePage() {
-  return <PortfolioHomeTemplate navItems={navItems} projects={projects} skills={skills} hero={hero} />;
+  return (
+    <PortfolioHomeTemplate
+      navItems={navItems}
+      projects={projects}
+      skills={skills}
+      dailyWorkItems={dailyWorkItems}
+      hero={hero}
+    />
+  );
 }

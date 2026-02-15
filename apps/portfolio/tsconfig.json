@@ -24,16 +24,16 @@
       "@/*": ["./src/*"],
       "@portfoliov2/portfolio-feature": ["../../libs/portfolio/feature/src/index.ts"],
       "@portfoliov2/portfolio-feature/*": ["../../libs/portfolio/feature/src/*"],
-      "@portfoliov2/shared-feature": ["../../libs/shared/feature/src/index.ts"],
-      "@portfoliov2/shared-feature/*": ["../../libs/shared/feature/src/*"],
-      "@portfoliov2/shared-utils": ["../../libs/shared/utils/src/index.ts"],
-      "@portfoliov2/shared-utils/*": ["../../libs/shared/utils/src/*"],
-      "@portfoliov2/shared-redux": ["../../libs/shared/redux/src/index.ts"],
-      "@portfoliov2/shared-redux/*": ["../../libs/shared/redux/src/*"],
-      "@portfoliov2/shared-type": ["../../libs/shared/type/src/index.ts"],
-      "@portfoliov2/shared-type/*": ["../../libs/shared/type/src/*"],
-      "@portfoliov2/shared-shadcn": ["../../libs/shared/shadcn/src/index.ts"],
-      "@portfoliov2/shared-shadcn/*": ["../../libs/shared/shadcn/src/*"]
+      "@shared/feature": ["../../libs/shared/feature/src/index.ts"],
+      "@shared/feature/*": ["../../libs/shared/feature/src/*"],
+      "@shared/utils": ["../../libs/shared/utils/src/index.ts"],
+      "@shared/utils/*": ["../../libs/shared/utils/src/*"],
+      "@shared/redux": ["../../libs/shared/redux/src/index.ts"],
+      "@shared/redux/*": ["../../libs/shared/redux/src/*"],
+      "@shared/type": ["../../libs/shared/type/src/index.ts"],
+      "@shared/type/*": ["../../libs/shared/type/src/*"],
+      "@shared/shadcn": ["../../libs/shared/shadcn/src/index.ts"],
+      "@shared/shadcn/*": ["../../libs/shared/shadcn/src/*"]
     },
     "types": ["node"]
   },
@@ -57,3 +57,4 @@
     "eslint.config.js"
   ]
 }
+

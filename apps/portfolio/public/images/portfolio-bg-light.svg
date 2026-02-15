@@ -1,0 +1,35 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1760" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFF"/>
+      <stop offset="1" stop-color="#EEF3FF"/>
+    </linearGradient>
+    <radialGradient id="r1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 200) rotate(26) scale(900 460)">
+      <stop stop-color="#60A5FA" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="r2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1390 280) rotate(12) scale(720 420)">
+      <stop stop-color="#A78BFA" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="r3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 760) rotate(-14) scale(980 340)">
+      <stop stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p2" width="52" height="52" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1" fill="#2563EB" fill-opacity="0.07"/>
+      <circle cx="30" cy="18" r="1" fill="#1D4ED8" fill-opacity="0.06"/>
+      <circle cx="43" cy="38" r="1" fill="#4338CA" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="blur2" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#lg)"/>
+  <rect width="1920" height="1080" fill="url(#r1)"/>
+  <rect width="1920" height="1080" fill="url(#r2)"/>
+  <rect width="1920" height="1080" fill="url(#r3)"/>
+  <ellipse cx="700" cy="450" rx="440" ry="90" transform="rotate(-12 700 450)" fill="#0EA5E9" fill-opacity="0.14" filter="url(#blur2)"/>
+  <ellipse cx="1220" cy="390" rx="420" ry="92" transform="rotate(-8 1220 390)" fill="#6366F1" fill-opacity="0.13" filter="url(#blur2)"/>
+  <rect width="1920" height="1080" fill="url(#p2)"/>
+</svg>

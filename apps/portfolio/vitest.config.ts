@@ -14,6 +14,12 @@ export default defineConfig({
   resolve: {
     alias: {
       '@': resolve(__dirname, './src'),
+      '@portfoliov2/portfolio-feature': resolve(__dirname, '../../libs/portfolio/feature/src/index.ts'),
+      '@shared/feature': resolve(__dirname, '../../libs/shared/feature/src/index.ts'),
+      '@shared/shadcn': resolve(__dirname, '../../libs/shared/shadcn/src/index.ts'),
+      '@shared/type': resolve(__dirname, '../../libs/shared/type/src/index.ts'),
+      '@shared/utils': resolve(__dirname, '../../libs/shared/utils/src/index.ts'),
     },
   },
 });
+

@@ -1,2 +1,2 @@
-export * from './lib/generalType'
+export * from './lib/generalType';
 

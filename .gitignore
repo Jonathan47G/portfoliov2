@@ -35,7 +35,7 @@ testem.log
 /typings
 pnpm-debug.log*
 *.log
-
+.cursor
 # System Files
 .DS_Store
 Thumbs.db

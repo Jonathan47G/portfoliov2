@@ -10,8 +10,9 @@
     "cssVariables": true
   },
   "aliases": {
-    "ui": "@portfoliov2/shared-shadcn",
-    "components": "@portfoliov2/shared-shadcn",
-    "utils": "@portfoliov2/shared-shadcn/lib/utils"
+    "ui": "@shared/shadcn",
+    "components": "@shared/shadcn",
+    "utils": "@shared/shadcn/lib/utils"
   }
 }
+

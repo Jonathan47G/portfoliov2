@@ -1,2 +1,8 @@
-export { hero, navItems, projects, skills } from './content/portfolio-content';
-export { PortfolioHomeTemplate } from './templates/portfolio-home-template';
+export {
+  dailyWorkItems,
+  hero,
+  navItems,
+  projects,
+  skills,
+} from './content/portfolioContent';
+export { PortfolioHomeTemplate } from './templates/PortfolioHomeTemplate';
