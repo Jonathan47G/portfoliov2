@@ -10,7 +10,15 @@ export type NavItem = {
 export type ProjectCardItem = {
   title: string;
   subtitle: string;
+  tagline?: string;
+  summary?: string;
+  stack?: string;
+  objective?: string;
+  context?: string;
+  role?: string;
+  interesting?: string;
   previewClassName: string;
+  imageUrl?: string;
   demoUrl?: string;
   codeUrl?: string;
 };

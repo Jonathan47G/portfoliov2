@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/portfolio"
+    },
+    {
+      "path": "./libs/portfolio/feature"
+    },
+    {
+      "path": "./libs/shared/feature"
+    },
+    {
+      "path": "./libs/shared/shadcn"
+    },
+    {
+      "path": "./libs/shared/type"
+    }
+  ]
+}
+

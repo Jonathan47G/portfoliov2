@@ -1,4 +1,5 @@
 import './global.css';
+import { VisitTracker } from './_components/VisitTracker';
 
 export const metadata = {
   title: 'Portfolio v2',
@@ -12,7 +13,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr" data-theme="default">
-      <body className="min-h-dvh bg-background text-foreground antialiased">{children}</body>
+      <body className="min-h-dvh bg-background text-foreground antialiased">
+        <VisitTracker />
+        {children}
+      </body>
     </html>
   );
 }

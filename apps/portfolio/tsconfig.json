@@ -22,8 +22,12 @@
     ],
     "paths": {
       "@/*": ["./src/*"],
-      "@portfoliov2/portfolio-feature": ["../../libs/portfolio/feature/src/index.ts"],
-      "@portfoliov2/portfolio-feature/*": ["../../libs/portfolio/feature/src/*"],
+      "@portfoliov2/portfolio-feature": [
+        "../../libs/portfolio/feature/src/index.ts"
+      ],
+      "@portfoliov2/portfolio-feature/*": [
+        "../../libs/portfolio/feature/src/*"
+      ],
       "@shared/feature": ["../../libs/shared/feature/src/index.ts"],
       "@shared/feature/*": ["../../libs/shared/feature/src/*"],
       "@shared/utils": ["../../libs/shared/utils/src/index.ts"],
@@ -55,6 +59,16 @@
     "src/**/*.test.ts",
     ".next",
     "eslint.config.js"
+  ],
+  "references": [
+    {
+      "path": "../../libs/shared/type"
+    },
+    {
+      "path": "../../libs/portfolio/feature"
+    },
+    {
+      "path": "../../libs/shared/shadcn"
+    }
   ]
 }
-
